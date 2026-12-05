@@ -1,2 +1,2 @@
 # Desk-releases
-pour les mises à jour de DIABZII Desk. 
+Ce dépôt public publie les installateurs de DIABZII Desk, l'application Windows qui aide les bureaux d'assistance administrative à gérer leurs clients, leurs pièces d'identité, leurs documents et leurs rappels, en français et en arabe. Chaque version y est mise en ligne automatiquement, avec son installateur et le fichier latest.yml que lisent les postes installés pour trouver les mises à jour. Les applications déjà installées se mettent à jour seules ; pour vérifier tout de suite, il suffit de lancer « Rechercher les mises à jour » dans Réglages. Le code source reste dans un dépôt privé : seul le journal de construction est visible ici.
